@@ -274,11 +274,10 @@ export default function Home() {
             >
               En savoir plus
             </a>
-            <a
-              href="/contact"
-              className="px-6 py-3 border border-blue-900 text-blue-900 rounded-lg hover:bg-blue-50 transition"
+            <a className="px-8 py-3 bg-white text-blue-900 rounded-lg font-semibold hover:bg-gray-100 transition shadow-lg"
+              href="https://wa.me/224610093485?text=Bonjour%20COTECH%20SERVICES%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20services.%20Pouvez-vous%20me%20renseigner%20%3F%0A%0A--Source--%0A%20Message%20envoy%C3%A9%20depuis%20mon%20site%20web%20cotechservices.com"
             >
-              Nous contacter
+              WhatsApp : +224 610 093 485
             </a>
           </div>
         </div>
