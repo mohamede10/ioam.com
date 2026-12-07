@@ -95,7 +95,7 @@ export default function ServiceMaintenanceDetail() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <Wrench className="h-12 w-12 text-white" />
           </div>
@@ -110,7 +110,7 @@ export default function ServiceMaintenanceDetail() {
 
       {/* Description principale */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-blue-900 mb-4">
@@ -148,7 +148,7 @@ export default function ServiceMaintenanceDetail() {
 
       {/* Services détaillés */}
       <section id="services" className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos prestations de maintenance
@@ -185,7 +185,7 @@ export default function ServiceMaintenanceDetail() {
 
       {/* Prestations */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos domaines d'expertise
@@ -210,7 +210,7 @@ export default function ServiceMaintenanceDetail() {
 
       {/* Formules */}
       <section className="py-10 bg-blue-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos formules de maintenance
@@ -307,7 +307,7 @@ export default function ServiceMaintenanceDetail() {
 
       {/* Processus */}
       <section className="py-10 bg-blue-900 text-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
               Notre processus d'intervention
@@ -337,7 +337,7 @@ export default function ServiceMaintenanceDetail() {
 
       {/* Avantages */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <h2 className="text-3xl font-bold text-center text-blue-900 mb-12">
             Pourquoi choisir COTECH SERVICES ?
           </h2>
@@ -369,7 +369,7 @@ export default function ServiceMaintenanceDetail() {
 
       {/* CTA */}
       <section className="py-10 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Un problème informatique ?
           </h2>

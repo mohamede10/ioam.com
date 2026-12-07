@@ -230,7 +230,7 @@ export default function FormationDetail() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <Icon className="h-12 w-12 text-white" />
           </div>
@@ -245,7 +245,7 @@ export default function FormationDetail() {
 
       {/* Informations clés - TOUTES les infos ici */}
       <section className="py-8 bg-white border-b">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-2 md:grid-cols-7 gap-4">
             <div className="text-center p-3">
               <Clock className="h-6 w-6 text-blue-900 mx-auto mb-2" />
@@ -295,7 +295,7 @@ export default function FormationDetail() {
 
       {/* Contenu principal */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid lg:grid-cols-3 gap-8">
             {/* Colonne gauche - Description */}
             <div className="lg:col-span-2 space-y-8">

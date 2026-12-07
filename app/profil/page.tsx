@@ -285,7 +285,7 @@ export default function Profil() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
         </div>
         
-        <div className="max-w-7xl mx-auto px-6 relative -mt-20 md:-mt-24">
+        <div className="w-full px-4 sm:px-6 lg:px-10 relative -mt-20 md:-mt-24">
           <div className="flex flex-col md:flex-row items-center md:items-end gap-6">
             <div className="relative">
               <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-4 border-white bg-white overflow-hidden shadow-lg">
@@ -321,7 +321,7 @@ export default function Profil() {
 
       {/* Bio et infos personnelles */}
       <section className="py-8 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-3 gap-8">
             <div className="md:col-span-2">
               <p className="text-gray-600">
@@ -334,7 +334,7 @@ export default function Profil() {
 
       {/* Statistiques */}
       <section className="py-8 bg-blue-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {achievements.map((item, index) => {
               const Icon = item.icon;
@@ -354,7 +354,7 @@ export default function Profil() {
 
       {/* Onglets */}
       <section className="py-4 bg-gray-50 sticky top-0 z-30 border-b">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="flex flex-wrap justify-center gap-2">
             {[
               { id: "experience", label: "Expériences", icon: Briefcase },
@@ -387,7 +387,7 @@ export default function Profil() {
       {/* Expériences */}
       {activeTab === "experience" && (
         <section className="py-16 bg-gray-50">
-          <div className="max-w-4xl mx-auto px-6">
+          <div className="w-full px-4 sm:px-6 lg:px-10">
             <h2 className="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-2">
               <Briefcase className="h-6 w-6 text-blue-900" />
               Parcours professionnel
@@ -431,7 +431,7 @@ export default function Profil() {
       {/* Formations */}
       {activeTab === "formation" && (
         <section className="py-16 bg-gray-50">
-          <div className="max-w-4xl mx-auto px-6">
+          <div className="w-full px-4 sm:px-6 lg:px-10">
             <h2 className="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-2">
               <GraduationCap className="h-6 w-6 text-blue-900" />
               Parcours académique
@@ -467,7 +467,7 @@ export default function Profil() {
       {/* Compétences */}
       {activeTab === "skills" && (
         <section className="py-16 bg-gray-50">
-          <div className="max-w-7xl mx-auto px-6">
+          <div className="w-full px-4 sm:px-6 lg:px-10">
             <h2 className="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-2">
               <Code2 className="h-6 w-6 text-blue-900" />
               Compétences techniques
@@ -547,7 +547,7 @@ export default function Profil() {
       {/* Certifications */}
       {activeTab === "certifications" && (
         <section className="py-16 bg-gray-50">
-          <div className="max-w-7xl mx-auto px-6">
+          <div className="w-full px-4 sm:px-6 lg:px-10">
             <h2 className="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-2">
               <Award className="h-6 w-6 text-blue-900" />
               Certifications
@@ -569,7 +569,7 @@ export default function Profil() {
       {/* Projets */}
       {activeTab === "projects" && (
         <section className="py-16 bg-gray-50">
-          <div className="max-w-7xl mx-auto px-6">
+          <div className="w-full px-4 sm:px-6 lg:px-10">
             <h2 className="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-2">
               <Rocket className="h-6 w-6 text-blue-900" />
               Projets réalisés
@@ -602,7 +602,7 @@ export default function Profil() {
       {/* Projets IoT */}
       {activeTab === "iot" && (
         <section className="py-16 bg-gray-50">
-          <div className="max-w-7xl mx-auto px-6">
+          <div className="w-full px-4 sm:px-6 lg:px-10">
             <h2 className="text-2xl font-bold text-gray-800 mb-8 flex items-center gap-2">
               <Cpu className="h-6 w-6 text-blue-900" />
               Projets IoT (Simulations Arduino)
@@ -642,7 +642,7 @@ export default function Profil() {
 
       {/* Contact rapide */}
       <section className="py-12 bg-blue-900 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h3 className="text-2xl font-bold mb-4">Intéressé par mon profil ?</h3>
           <p className="mb-6">N'hésitez pas à me contacter pour discuter de vos projets ou opportunités de collaboration</p>
           <div className="flex flex-wrap gap-4 justify-center">

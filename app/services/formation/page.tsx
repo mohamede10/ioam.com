@@ -93,7 +93,7 @@ export default function ServiceFormationDetail() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <GraduationCap className="h-12 w-12 text-white" />
           </div>
@@ -108,7 +108,7 @@ export default function ServiceFormationDetail() {
 
       {/* Description principale */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-blue-900 mb-4">
@@ -146,7 +146,7 @@ export default function ServiceFormationDetail() {
 
       {/* Formations détaillées */}
       <section id="formations" className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos programmes de formation
@@ -183,7 +183,7 @@ export default function ServiceFormationDetail() {
 
       {/* Programmes */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Durées et niveaux
@@ -208,7 +208,7 @@ export default function ServiceFormationDetail() {
 
       {/* Processus */}
       <section className="py-10 bg-blue-900 text-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
               Notre méthodologie pédagogique
@@ -238,7 +238,7 @@ export default function ServiceFormationDetail() {
 
       {/* Avantages */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <h2 className="text-3xl font-bold text-center text-blue-900 mb-12">
             Pourquoi choisir nos formations ?
           </h2>
@@ -270,7 +270,7 @@ export default function ServiceFormationDetail() {
 
       {/* Témoignage */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
             <div className="flex flex-col md:flex-row items-center gap-8">
               <div className="bg-blue-100 w-24 h-24 rounded-full flex items-center justify-center flex-shrink-0">
@@ -299,7 +299,7 @@ export default function ServiceFormationDetail() {
 
       {/* CTA */}
       <section className="py-10 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Prêt à faire évoluer votre carrière ?
           </h2>

@@ -97,7 +97,7 @@ export default function ServiceVenteDetail() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <ShoppingCart className="h-12 w-12 text-white" />
           </div>
@@ -112,7 +112,7 @@ export default function ServiceVenteDetail() {
 
       {/* Description principale */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-blue-900 mb-4">
@@ -150,7 +150,7 @@ export default function ServiceVenteDetail() {
 
       {/* Catégories de produits */}
       <section id="categories" className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos catégories de produits
@@ -187,7 +187,7 @@ export default function ServiceVenteDetail() {
 
       {/* Marques partenaires */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos marques partenaires
@@ -212,7 +212,7 @@ export default function ServiceVenteDetail() {
 
       {/* Avantages */}
       <section className="py-10 bg-blue-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <h2 className="text-3xl font-bold text-center text-blue-900 mb-12">
             Pourquoi acheter chez COTECH SERVICES ?
           </h2>
@@ -251,7 +251,7 @@ export default function ServiceVenteDetail() {
 
       {/* Processus d'achat */}
       <section className="py-10 bg-blue-900 text-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
               Processus d'achat simplifié
@@ -281,7 +281,7 @@ export default function ServiceVenteDetail() {
 
       {/* Offres spéciales */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="bg-gradient-to-r from-blue-600 to-blue-800 rounded-2xl p-8 text-white">
             <div className="text-center">
               <h3 className="text-2xl font-bold mb-2">Offres spéciales entreprises</h3>
@@ -301,7 +301,7 @@ export default function ServiceVenteDetail() {
 
       {/* CTA */}
       <section className="py-10 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Besoin d'équipements informatiques ?
           </h2>

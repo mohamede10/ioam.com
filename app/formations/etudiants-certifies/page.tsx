@@ -166,7 +166,7 @@ export default function EtudiantsCertifies() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <Award className="h-12 w-12 text-white" />
           </div>
@@ -181,7 +181,7 @@ export default function EtudiantsCertifies() {
 
       {/* Statistiques */}
       <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             <div className="text-center">
               <div className="text-4xl font-bold text-blue-900">+120</div>
@@ -205,7 +205,7 @@ export default function EtudiantsCertifies() {
 
       {/* Recherche et filtres */}
       <section className="py-8 bg-gray-50 border-b">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row gap-4">
             <div className="flex-1 relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-gray-400" />
@@ -238,7 +238,7 @@ export default function EtudiantsCertifies() {
 
       {/* Liste des étudiants certifiés */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {filteredStudents.map((student) => (
               <div key={student.id} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition group">
@@ -406,7 +406,7 @@ export default function EtudiantsCertifies() {
 
       {/* CTA */}
       <section className="py-10 bg-gradient-to-r from-blue-900 to-blue-800 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Vous aussi, devenez certifié !
           </h2>

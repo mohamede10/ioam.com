@@ -113,7 +113,7 @@ export default function InscriptionPage() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <GraduationCap className="h-12 w-12 text-white" />
           </div>
@@ -128,7 +128,7 @@ export default function InscriptionPage() {
 
       {/* Formulaire d'inscription */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="bg-white rounded-2xl shadow-xl overflow-hidden">
             {/* Types de formation */}
             <div className="grid grid-cols-2 border-b">

@@ -41,7 +41,7 @@ export default function TestimonialsSection() {
 
   return (
     <section className="py-10 bg-gradient-to-br from-blue-50 to-white">
-      <div className="max-w-5xl mx-auto px-6">
+      <div className="w-full px-6 sm:px-8 lg:px-12">
         <div className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
             Ce que disent nos clients
@@ -50,10 +50,10 @@ export default function TestimonialsSection() {
         </div>
 
         <div className="relative">
-          <button onClick={prev} className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-4 lg:-translate-x-12 z-10 bg-blue-900 text-white rounded-full p-2">
+          <button onClick={prev} className="absolute left-0 top-1/2 -translate-y-1/2 -translate-x-3 lg:-translate-x-8 z-10 bg-blue-900 text-white rounded-full p-2">
             <ChevronLeft className="h-6 w-6" />
           </button>
-          <button onClick={next} className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-4 lg:translate-x-12 z-10 bg-blue-900 text-white rounded-full p-2">
+          <button onClick={next} className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-3 lg:translate-x-8 z-10 bg-blue-900 text-white rounded-full p-2">
             <ChevronRight className="h-6 w-6" />
           </button>
 

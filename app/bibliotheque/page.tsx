@@ -249,7 +249,7 @@ export default function Bibliotheque() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <BookOpen className="h-12 w-12 text-white" />
           </div>
@@ -263,7 +263,7 @@ export default function Bibliotheque() {
       </section>
 
       {/* Section principale */}
-      <div className="max-w-7xl mx-auto px-6 py-12">
+      <div className="w-full px-4 sm:px-6 lg:px-10 py-12">
         
         {/* Barre de recherche et filtres */}
         <div className="mb-12">

@@ -1,14 +1,14 @@
 "use client";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import FormationSection  from "@/components/FormationSection";
-import { 
-  Code2, 
-  Wifi, 
-  Cpu, 
-  Wrench, 
-  ShoppingCart, 
-  MapPin, 
+import FormationSection from "@/components/FormationSection";
+import {
+  Code2,
+  Wifi,
+  Cpu,
+  Wrench,
+  ShoppingCart,
+  MapPin,
   GraduationCap,
   ChevronRight,
   Globe,
@@ -22,6 +22,7 @@ import {
 export default function Home() {
   const currentYear = new Date().getFullYear();
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [currentImage, setCurrentImage] = useState(0);
 
   // Slides avec images et textes personnalisés
   const slides = [
@@ -54,7 +55,23 @@ export default function Home() {
     }
   ];
 
-  // Changement automatique toutes les 5 secondes
+  // Images du carrousel "Qui sommes-nous"
+  const aproposImages = [
+    {
+      src: "/images/apropos/apropos Atelier électronique COTECH SERVICES.png",
+      alt: "COTECH SERVICES - Atelier électronique"
+    },
+    {
+      src: "/images/apropos/apropos Formation COTECH _ atelier de développement web.png",
+      alt: "COTECH SERVICES - Innovation technologique"
+    },
+    {
+      src: "/images/apropos/apropos Boutique high-tech Cotech Services lumineuse.png",
+      alt: "COTECH SERVICES - Équipe technique"
+    }
+  ];
+
+  // Changement automatique du slider hero toutes les 6 secondes
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % slides.length);
@@ -62,7 +79,15 @@ export default function Home() {
     return () => clearInterval(interval);
   }, [slides.length]);
 
-  // Navigation manuelle
+  // Auto-défilement du carrousel "Qui sommes-nous"
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentImage((prev) => (prev + 1) % aproposImages.length);
+    }, 5000);
+    return () => clearInterval(interval);
+  }, [aproposImages.length]);
+
+  // Navigation manuelle du slider hero
   const nextSlide = () => {
     setCurrentSlide((prev) => (prev + 1) % slides.length);
   };
@@ -145,9 +170,8 @@ export default function Home() {
           return (
             <div
               key={index}
-              className={`absolute inset-0 transition-opacity duration-1000 ${
-                index === currentSlide ? "opacity-100" : "opacity-0"
-              }`}
+              className={`absolute inset-0 transition-opacity duration-1000 ${index === currentSlide ? "opacity-100" : "opacity-0"
+                }`}
             >
               <Image
                 src={slide.src}
@@ -156,11 +180,11 @@ export default function Home() {
                 className="object-cover brightness-50"
                 priority={index === 0}
               />
-              
+
               {/* Contenu du slide */}
               <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/30">
                 <div className="h-full flex items-center justify-center">
-                  <div className="max-w-4xl mx-auto px-6 text-center text-white">
+                  <div className="max-w-5xl mx-auto px-4 sm:px-6 text-center text-white">
                     <div className="mb-4 flex justify-center">
                       <div className="bg-white/20 backdrop-blur-sm p-3 rounded-full">
                         <Icon className="h-12 w-12" />
@@ -172,10 +196,7 @@ export default function Home() {
                     <p className="text-xl sm:text-2xl md:text-3xl font-semibold mb-6 text-blue-300">
                       {slide.subtitle}
                     </p>
-                    
-                    {/* Features */}
-                    
-                    
+
                     <div className="flex flex-wrap justify-center gap-4">
                       <a
                         href={slide.buttonLink}
@@ -217,34 +238,33 @@ export default function Home() {
             <button
               key={index}
               onClick={() => setCurrentSlide(index)}
-              className={`transition-all h-2 rounded-full ${
-                index === currentSlide
-                  ? "w-8 bg-white"
-                  : "w-2 bg-white/50 hover:bg-white/75"
-              }`}
+              className={`transition-all h-2 rounded-full ${index === currentSlide
+                ? "w-8 bg-white"
+                : "w-2 bg-white/50 hover:bg-white/75"
+                }`}
             />
           ))}
         </div>
       </section>
 
       {/* Présentation rapide */}
-      <section className="max-w-7xl mx-auto px-6 py-10 grid md:grid-cols-2 gap-12 items-center">
+      <section className="w-full px-4 sm:px-6 lg:px-10 py-10 grid md:grid-cols-2 gap-12 items-center">
         <div className="text-center md:text-left">
           <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
             Qui sommes-nous ?
           </h2>
           <p className="text-gray-700 leading-relaxed mb-4 text-justify">
-            <span className="font-semibold text-blue-900">COTECH SERVICES</span> est une entreprise multiservices 
-            spécialisée dans les technologies de l'information (IT), les solutions numériques, 
+            <span className="font-semibold text-blue-900">COTECH SERVICES</span> est une entreprise multiservices
+            spécialisée dans les technologies de l'information (IT), les solutions numériques,
             les systèmes intelligents (IoT), la maintenance matérielle et logicielle.
             L'entreprise propose des services professionnels adaptés aux particuliers, entreprises, institutions et organisations souhaitant moderniser leurs infrastructures technologiques.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4 text-justify">
-              Elle fonctionne principalement en ligne et offre des prestations à distance ainsi que des interventions techniques sur site dans un rayon déterminé selon les besoins des clients.
+            Elle fonctionne principalement en ligne et offre des prestations à distance ainsi que des interventions techniques sur site dans un rayon déterminé selon les besoins des clients.
           </p>
-  
+
           <p className="text-gray-700 leading-relaxed mb-6 text-justify">
-            Nous proposons des services professionnels adaptés aux particuliers, entreprises, 
+            Nous proposons des services professionnels adaptés aux particuliers, entreprises,
             institutions et organisations souhaitant moderniser leurs infrastructures technologiques.
           </p>
           <div className="flex flex-wrap gap-3 justify-center md:justify-start">
@@ -262,20 +282,60 @@ export default function Home() {
             </a>
           </div>
         </div>
-        <div className="flex justify-center">
-          <Image
-            src="/images/apropos/pdg.jpg"
-            alt="COTECH SERVICES - Innovation technologique"
-            width={500}
-            height={300}
-            className="rounded-lg shadow-lg object-cover"
-          />
+
+        {/* Carrousel d'images "Qui sommes-nous" ÉLARGI */}
+        <div className="flex justify-center md:justify-end w-full">
+          <div className="relative w-full max-w-[850px]">
+            <div className="relative w-full h-[250px] md:h-[400px] rounded-lg shadow-lg overflow-hidden">
+              {aproposImages.map((img, index) => (
+                <Image
+                  key={index}
+                  src={img.src}
+                  alt={img.alt}
+                  fill
+                  className={`object-cover transition-opacity duration-700 ${index === currentImage ? "opacity-100" : "opacity-0"
+                    }`}
+                />
+              ))}
+            </div>
+
+            {/* Boutons de navigation */}
+            <button
+              onClick={() =>
+                setCurrentImage((prev) => (prev - 1 + aproposImages.length) % aproposImages.length)
+              }
+              className="absolute left-2 top-1/2 -translate-y-1/2 z-10 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition backdrop-blur-sm"
+              aria-label="Image précédente"
+            >
+              <ChevronLeft className="h-5 w-5" />
+            </button>
+            <button
+              onClick={() => setCurrentImage((prev) => (prev + 1) % aproposImages.length)}
+              className="absolute right-2 top-1/2 -translate-y-1/2 z-10 bg-black/50 hover:bg-black/70 text-white p-2 rounded-full transition backdrop-blur-sm"
+              aria-label="Image suivante"
+            >
+              <ChevronRightIcon className="h-5 w-5" />
+            </button>
+
+            {/* Indicateurs (dots) */}
+            <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-10 flex gap-2">
+              {aproposImages.map((_, index) => (
+                <button
+                  key={index}
+                  onClick={() => setCurrentImage(index)}
+                  className={`transition-all h-2 rounded-full ${index === currentImage ? "w-6 bg-white" : "w-2 bg-white/50 hover:bg-white/75"
+                    }`}
+                  aria-label={`Aller à l'image ${index + 1}`}
+                />
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
       {/* Services */}
       <section className="py-6 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos domaines d'expertise
@@ -284,12 +344,12 @@ export default function Home() {
               Des solutions technologiques complètes adaptées à vos besoins
             </p>
           </div>
-          
+
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {services.map((service, index) => {
               const Icon = service.icon;
               return (
-                <div 
+                <div
                   key={index}
                   className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition group"
                 >
@@ -302,7 +362,7 @@ export default function Home() {
                   <p className="text-gray-600 mb-4">
                     {service.description}
                   </p>
-                  <a 
+                  <a
                     href={service.link}
                     className="text-blue-900 font-medium inline-flex items-center gap-1 hover:gap-2 transition"
                   >
@@ -316,7 +376,7 @@ export default function Home() {
       </section>
 
       {/* Pourquoi choisir COTECH SERVICES */}
-      <section className="py-8 max-w-7xl mx-auto px-4">
+      <section className="py-8 w-full px-4 sm:px-6 lg:px-10">
         <h2 className="text-3xl sm:text-4xl font-bold text-center text-blue-900 mb-12">
           Pourquoi choisir COTECH SERVICES ?
         </h2>
@@ -341,9 +401,9 @@ export default function Home() {
       </section>
       {/* Formation & Accompagnement */}
       <FormationSection />
-      {/* Contact et horaires */}
+      {/* Contact et horaires 
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 gap-12">
             <div>
               <h2 className="text-3xl font-bold text-blue-900 mb-6">
@@ -356,7 +416,7 @@ export default function Home() {
                   </div>
                   <div>
                     <p className="font-semibold">Adresse</p>
-                    <p className="text-gray-600">Conakry, Guinée</p>
+                    <p className="text-gray-600">Conakry, Cobayah</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -365,7 +425,7 @@ export default function Home() {
                   </div>
                   <div>
                     <p className="font-semibold">Téléphone / WhatsApp</p>
-                    <p className="text-gray-600">+224 628 811 827 / +224 610 093 485</p>
+                    <p className="text-gray-600">+224 628 811 827 - 610 093 485</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -374,7 +434,7 @@ export default function Home() {
                   </div>
                   <div>
                     <p className="font-semibold">Email</p>
-                    <p className="text-gray-600">cotechservices.gn@gmail.com</p>
+                    <p className="text-gray-600">contact@cotechservices.com</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
@@ -400,7 +460,7 @@ export default function Home() {
                 </div>
                 <div className="flex justify-between items-center border-b pb-2">
                   <span className="font-semibold">Interventions sur site :</span>
-                  <span className="text-gray-600">Conakry</span>
+                  <span className="text-gray-600">Conakry, Cobayah</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="font-semibold">Projets spécifiques :</span>
@@ -408,7 +468,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="mt-6 p-4 bg-blue-800 rounded-lg text-center text-white">
-                <a
+                <a className="px-8 py-3 bg-white text-blue-900 rounded-lg font-semibold hover:bg-gray-100 transition shadow-lg"
                   href="https://wa.me/224610093485?text=Bonjour%20COTECH%20SERVICES%2C%20je%20suis%20int%C3%A9ress%C3%A9%20par%20vos%20services.%20Pouvez-vous%20me%20renseigner%20%3F%0A%0A--Source--%0A%20Message%20envoy%C3%A9%20depuis%20mon%20site%20web%20cotechservices.com"
                 >
                   WhatsApp : +224 610 093 485
@@ -417,7 +477,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section>*/}
     </main>
   );
 }

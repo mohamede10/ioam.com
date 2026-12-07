@@ -46,7 +46,7 @@ export default function FormationSection({
   if (variant === "compact") {
     return (
       <section className={`py-12 ${bgColor} ${textColor}`}>
-        <div className="max-w-7xl mx-auto px-4 text-center">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <div className="flex items-center justify-center gap-3 mb-4">
             <GraduationCap className="h-10 w-10" />
             <h2 className="text-2xl font-bold">{data.title}</h2>
@@ -66,7 +66,7 @@ export default function FormationSection({
   if (variant === "minimal") {
     return (
       <section className={`py-8 ${bgColor} ${textColor}`}>
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-3">
               <GraduationCap className="h-8 w-8" />
@@ -90,7 +90,7 @@ export default function FormationSection({
   // Version par défaut (complète) - 5 formations par ligne sur desktop
   return (
     <section className={`py-10 ${bgColor} ${textColor}`}>
-      <div className="max-w-7xl mx-auto px-4 text-center">
+      <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
         <GraduationCap className="h-16 w-16 mx-auto mb-4" />
         <h2 className="text-3xl sm:text-4xl font-bold mb-4">
           {data.title}

@@ -238,7 +238,7 @@ export default function Formations() {
           priority
           unoptimized
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <GraduationCap className="h-12 w-12 text-white" />
           </div>
@@ -253,7 +253,7 @@ export default function Formations() {
 
       {/* Statistiques */}
       <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             <div className="text-center">
               <div className="text-4xl font-bold text-blue-900">+800</div>
@@ -277,7 +277,7 @@ export default function Formations() {
 
       {/* Avantages - Chaque avantage a sa propre page avec lien */}
       <section className="py-12 bg-blue-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-3 gap-6">
             
             {/* 1. Bibliothèque - Lien vers page dédiée */}
@@ -321,7 +321,7 @@ export default function Formations() {
 
       {/* Liste des formations - 16 formations */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Des cursus adaptés à tous les niveaux
@@ -373,7 +373,7 @@ export default function Formations() {
 
       {/* Pourquoi nous choisir */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Pourquoi nous choisir ?

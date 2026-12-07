@@ -97,7 +97,7 @@ export default function About() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4">
             À propos de nous
           </h1>
@@ -108,7 +108,7 @@ export default function About() {
       </section>
       {/* SECTION 8: Chiffres clés */}
       <section className="py-10 bg-white overflow-x-auto">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <h2 className="text-3xl sm:text-4xl font-bold text-center text-blue-900 mb-12">
             Chiffres clés
           </h2>
@@ -130,7 +130,7 @@ export default function About() {
       </section>
       {/* SECTION 2: Présentation Générale */}
       <section className="py-5 bg-white">
-        <div className="max-w-7xl mx-auto px-6"> <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10"> <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-6">
                 Présentation Générale de COTECH SERVICES GUINEE
               </h2>
           <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -202,7 +202,7 @@ export default function About() {
 
       {/* SECTION 3: Vision & Mission */}
       <section className="py-10 bg-gradient-to-br from-blue-50 to-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 gap-8 mb-5">
             {/* Vision */}
             <div className="bg-gradient-to-r from-blue-900 to-blue-800 text-white p-8 rounded-xl shadow-xl">
@@ -251,7 +251,7 @@ export default function About() {
 
       {/* SECTION 4: Valeurs Fondamentales */}
       <section className="py-5 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos Valeurs Fondamentales
@@ -287,7 +287,7 @@ export default function About() {
 
       {/* SECTION 5: Nos Services Clés */}
       <section className="py-5 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos Services Clés
@@ -316,12 +316,12 @@ export default function About() {
 
       {/* SECTION 6: Objectifs */}
       <section className="py-5 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <h2 className="text-3xl sm:text-4xl font-bold text-center text-blue-900 mb-12">
             Nos Objectifs
           </h2>
           
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid md:grid-cols-2 gap-8 text-black">
             {/* Objectifs Généraux */}
             <div className="bg-blue-50 p-6 rounded-lg">
               <h3 className="text-2xl font-bold text-blue-900 mb-4 flex items-center gap-2">
@@ -345,20 +345,12 @@ export default function About() {
             </div>
 
             {/* Objectifs Spécifiques */}
-            <div className="bg-blue-50 p-6 rounded-lg">
+            <div className="bg-blue-50 p-6 rounded-lg text-black">
               <h3 className="text-2xl font-bold text-blue-900 mb-4 flex items-center gap-2">
                 <Target className="h-6 w-6" />
                 Objectifs Spécifiques
               </h3>
               <ul className="space-y-2">
-                <li className="flex items-start gap-2">
-                  <CheckCircle className="h-5 w-5 text-blue-900 mt-0.5" />
-                  <span>Réaliser des projets web et applicatifs performants</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <CheckCircle className="h-5 w-5 text-blue-900 mt-0.5" />
-                  <span>Mettre en place des infrastructures réseaux sécurisées</span>
-                </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle className="h-5 w-5 text-blue-900 mt-0.5" />
                   <span>Concevoir et déployer des solutions IoT adaptées</span>
@@ -379,7 +371,7 @@ export default function About() {
 
       {/* SECTION 7: Engagement Qualité */}
       <section className="py-10 bg-gradient-to-r from-blue-900 to-blue-800 text-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <h2 className="text-3xl sm:text-4xl font-bold text-center mb-8">
             Notre Engagement Qualité
           </h2>
@@ -409,31 +401,6 @@ export default function About() {
       </section>
 
       {/* SECTION 9: CTA */}
-      <section className="py-10 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
-          <h2 className="text-3xl font-bold mb-4">
-            Prêt à collaborer avec COTECH SERVICES ?
-          </h2>
-          <p className="text-xl mb-8">
-            Contactez-nous pour discuter de vos projets technologiques
-          </p>
-          <div className="flex flex-wrap gap-4 justify-center mb-8">
-            <a
-              href="/contact"
-              className="px-8 py-3 bg-white text-blue-900 rounded-lg font-semibold hover:bg-gray-100 transition"
-            >
-              Nous contacter
-            </a>
-            <a
-              href="/services"
-              className="px-8 py-3 border-2 border-white text-white rounded-lg font-semibold hover:bg-white/10 transition"
-            >
-              Découvrir nos services
-            </a>
-          </div>
-          <SocialLinks variant="light" showContact={true} />
-        </div>
-      </section>
     </main>
   );
 }

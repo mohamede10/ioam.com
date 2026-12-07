@@ -92,7 +92,7 @@ export default function ServiceConseilDetail() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <Users className="h-12 w-12 text-white" />
           </div>
@@ -107,7 +107,7 @@ export default function ServiceConseilDetail() {
 
       {/* Description principale */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl font-bold text-blue-900 mb-4">
@@ -145,7 +145,7 @@ export default function ServiceConseilDetail() {
 
       {/* Prestations détaillées */}
       <section id="prestations" className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Nos prestations de conseil
@@ -182,7 +182,7 @@ export default function ServiceConseilDetail() {
 
       {/* Domaines */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Domaines d'expertise
@@ -207,7 +207,7 @@ export default function ServiceConseilDetail() {
 
       {/* Processus */}
       <section className="py-10 bg-blue-900 text-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
               Notre méthodologie
@@ -237,7 +237,7 @@ export default function ServiceConseilDetail() {
 
       {/* Avantages */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <h2 className="text-3xl font-bold text-center text-blue-900 mb-12">
             Pourquoi choisir nos consultants ?
           </h2>
@@ -269,7 +269,7 @@ export default function ServiceConseilDetail() {
 
       {/* CTA */}
       <section className="py-10 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Besoin d'optimiser votre système d'information ?
           </h2>

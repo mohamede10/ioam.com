@@ -310,7 +310,7 @@ export default function Services() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4">
             Services IT complets
           </h1>
@@ -330,7 +330,7 @@ export default function Services() {
 
       {/* Liste des services en grille 3 par ligne */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {services.map((service) => {
               const Icon = service.icon;
@@ -393,7 +393,7 @@ export default function Services() {
 
       {/* Pourquoi nos services */}
       <section className="py-10 bg-blue-900 text-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4">
               Pourquoi nos services ?
@@ -422,7 +422,7 @@ export default function Services() {
 
       {/* Technologies utilisées */}
       <section className="py-10 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Technologies & Outils
@@ -470,7 +470,7 @@ export default function Services() {
 
       {/* Processus de travail */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="text-center mb-12">
             <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
               Notre processus de travail

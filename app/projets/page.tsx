@@ -307,7 +307,7 @@ export default function Projets() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4">
             Nos Réalisations
           </h1>
@@ -319,7 +319,7 @@ export default function Projets() {
 
       {/* Statistiques */}
       <section className="py-12 bg-white">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             <div className="text-center">
               <div className="text-4xl font-bold text-blue-900">+50</div>
@@ -343,7 +343,7 @@ export default function Projets() {
 
       {/* Filtres */}
       <section className="py-8 bg-gray-50 sticky top-16 z-40 shadow-sm">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="flex flex-wrap justify-center gap-3">
             {categories.map((cat) => {
               const Icon = cat.icon;
@@ -369,7 +369,7 @@ export default function Projets() {
 
       {/* Grille des projets */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           {filteredProjects.length === 0 ? (
             <div className="text-center py-12">
               <p className="text-gray-500">Aucun projet dans cette catégorie</p>
@@ -429,7 +429,7 @@ export default function Projets() {
 
       {/* CTA */}
       <section className="py-10 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Vous avez un projet similaire ?
           </h2>

@@ -541,7 +541,7 @@ export default function EShop() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <ShoppingCart className="h-12 w-12 text-white" />
           </div>
@@ -556,7 +556,7 @@ export default function EShop() {
 
       {/* Barre de recherche et filtres */}
       <section className="py-8 bg-white border-b sticky top-16 z-30 shadow-sm">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="flex flex-col md:flex-row gap-4 justify-between items-center">
             <div className="relative w-full md:w-96">
               <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 h-5 w-5" />
@@ -594,7 +594,7 @@ export default function EShop() {
 
       {/* Grille des produits */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <p className="text-sm text-gray-500 mb-4">
             {filteredProducts.length} produit(s) trouvé(s) - Page {currentPage} sur {totalPages || 1}
           </p>

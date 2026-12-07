@@ -42,7 +42,7 @@ export default function Actualites() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-3xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <h1 className="text-4xl sm:text-5xl font-extrabold text-white mb-4">
             Actualités
           </h1>
@@ -54,7 +54,7 @@ export default function Actualites() {
 
       {/* Liste des actualités */}
       <section className="py-10 bg-gray-50">
-        <div className="max-w-6xl mx-auto px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {actualites.map((article) => (
               <div key={article.id} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition">

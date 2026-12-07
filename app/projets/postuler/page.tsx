@@ -49,7 +49,7 @@ export default function Postuler() {
   };
 
   return (
-    <div className="max-w-3xl mx-auto px-6 py-12">
+    <div className="w-full px-4 sm:px-6 lg:px-10 py-12">
       <h1 className="text-3xl font-extrabold text-blue-900 mb-6">
         Postuler à l’IOAM
       </h1>

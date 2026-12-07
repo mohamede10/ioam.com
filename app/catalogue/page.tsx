@@ -421,7 +421,7 @@ export default function Catalogue() {
           className="object-cover brightness-50"
           priority
         />
-        <div className="relative z-10 max-w-4xl px-4">
+        <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6">
           <div className="bg-blue-900/20 backdrop-blur-sm inline-block p-3 rounded-full mb-4">
             <FileText className="h-12 w-12 text-white" />
           </div>
@@ -461,13 +461,11 @@ export default function Catalogue() {
 
       {/* Introduction */}
       <section className="py-5 bg-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h2 className="text-3xl font-bold text-blue-900 mb-4">
             COTECH SERVICES - AFRICA THINKING
           </h2>
-          <p className="text-gray-600 text-lg">
-            Entreprise multiservices spécialisée dans les technologies de l'information, 
-            les solutions numériques et les systèmes intelligents pour l'Afrique. <span className="font-bold text-blue-900">#AFRICA #TECHNOLOGY #INNOVATION</span>
+          <p className="text-gray-600 text-lg"><span className="font-bold text-blue-900">#AFRICA #TECHNOLOGY #INNOVATION</span>
           </p>
           <div className="mt-6 flex justify-center gap-6 text-sm text-gray-500">
             <span className="flex items-center gap-2 text-blue-900"><Shield className="h-4 w-4" /> Expertise garantie</span>
@@ -479,17 +477,8 @@ export default function Catalogue() {
 
       {/* Grille des services - TOUS LES 12 SERVICES */}
       <div id="catalogue-content" ref={catalogueRef}>
-        <section className="py-16 bg-gray-50">
-          <div className="max-w-7xl mx-auto px-6">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl sm:text-4xl font-bold text-blue-900 mb-4">
-                Nos Prestations
-              </h2>
-              <p className="text-gray-600 max-w-2xl mx-auto">
-                Des solutions complètes adaptées à tous vos besoins
-              </p>
-            </div>
-
+        <section className="py-10 bg-gray-50">
+          <div className="w-full px-4 sm:px-6 lg:px-10">
             <div className="space-y-12">
               {services.map((service, index) => {
                 const Icon = service.icon;
@@ -593,7 +582,7 @@ export default function Catalogue() {
 
         {/* Tableau récapitulatif */}
         <section className="py-16 bg-white">
-          <div className="max-w-7xl mx-auto px-6">
+          <div className="w-full px-4 sm:px-6 lg:px-10">
             <h2 className="text-3xl font-bold text-center text-blue-900 mb-8">
               Récapitulatif des Services
             </h2>
@@ -631,7 +620,7 @@ export default function Catalogue() {
 
       {/* CTA Contact */}
       <section className="py-16 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
-        <div className="max-w-4xl mx-auto text-center px-6">
+        <div className="w-full px-4 sm:px-6 lg:px-10 text-center">
           <h2 className="text-3xl font-bold mb-4">
             Besoin d'un renseignement ?
           </h2>
